@@ -1,0 +1,388 @@
+/* Reset default margins, paddings, and box sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set base font and background color */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Header container */
+#header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 2rem;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Container for layout */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo image */
+#header-img {
+  height: 50px;
+}
+
+/* Navigation bar */
+#nav-bar ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #007BFF;
+}
+
+/* Hero section */
+#hero {
+  padding: 8rem 2rem 4rem; /* top padding accounts for fixed header */
+  text-align: center;
+  background-color: #eef6f9;
+}
+
+/* Hero title */
+#hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #222;
+}
+
+/* Form container */
+#form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Email input */
+#email {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+/* Submit button */
+#submit {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#submit:hover {
+  background-color: #0056b3;
+}
+
+/* Features Section */
+#features {
+  padding: 4rem 2rem;
+  background-color: #fff;
+  text-align: center;
+}
+
+/* Section heading */
+#features h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+/* Features list layout */
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  list-style: none;
+  padding: 0;
+}
+
+.features-list li {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Feature title */
+.features-list h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #007BFF;
+}
+
+/* Feature description */
+.features-list p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* About Section */
+#about {
+  padding: 4rem 2rem;
+  background-color: #f1f5f9;
+  text-align: center;
+}
+
+/* About heading */
+#about h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* About paragraph */
+#about p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Pricing Section */
+#pricing {
+  padding: 4rem 2rem;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+/* Pricing heading */
+#pricing h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+/* Pricing plans list */
+.pricing-plans {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+/* Individual plan card */
+.pricing-plans li {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 2rem;
+  background-color: #f8fafc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Plan title */
+.pricing-plans li h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+/* Plan description */
+.pricing-plans li p {
+  font-size: 1rem;
+  color: #475569;
+}
+
+
+/* Promo Section */
+#promo {
+  padding: 4rem 2rem;
+  background-color: #f1f5f9;
+  text-align: center;
+}
+
+/* Promo heading */
+#promo h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1e293b;
+}
+
+/* Responsive iframe */
+#video {
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Footer / Contact Section */
+footer {
+  background-color: #0f172a;
+  color: #f8fafc;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+/* Footer heading */
+footer h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #f1f5f9;
+}
+
+/* Footer paragraph and links */
+footer p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+footer a {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #0ea5e9;
+}
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  /* General adjustments */
+  body {
+    font-size: 16px;
+  }
+
+  header .container,
+  nav ul,
+  section,
+  footer {
+    padding: 1rem;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* Nav links stacked vertically */
+  nav ul.nav-links {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  nav ul.nav-links li {
+    margin: 0;
+  }
+
+  /* Hero section */
+  #hero h1 {
+    font-size: 2rem;
+  }
+
+  #form {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  #form input[type="email"],
+  #form input[type="submit"] {
+    width: 100%;
+  }
+
+  /* Features list vertical layout */
+  .features-list {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  /* Pricing plans vertical layout */
+  .pricing-plans {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  /* Video iframe full width */
+  #video {
+    width: 100%;
+    height: auto;
+  }
+
+  /* Footer adjustments */
+  footer {
+    padding: 2rem 1rem;
+  }
+}
+
+/* Base navigation styling */
+#nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Navigation list default */
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+/* Hide nav-links on small screens initially */
+@media (max-width: 768px) {
+  #menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #fff;
+    position: absolute;
+    top: 100%;
+    right: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+    z-index: 1000;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+}

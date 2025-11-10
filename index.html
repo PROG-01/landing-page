@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Finance App</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <!-- Header with Navigation -->
+    <header id="header">
+      <div class="container">
+        <img 
+          id="header-img" 
+          src="https://img.freepik.com/premium-vector/wallet-icon-with-dollar-symbol-digital-wallet-vector-icon-flat-style-sign-bank-card-icon_615232-1283.jpg" 
+          alt="Personal finance tracking app logo" 
+        />
+        
+        <nav id="nav-bar">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#features">Features</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#pricing">Pricing</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero">
+        <h1>Take Control of Your Finances</h1>
+        <form id="form" method="post" action="https://www.freecodecamp.com/email-submit">
+          <input 
+            id="email" 
+            type="email" 
+            name="email" 
+            placeholder="Enter your email" 
+            required 
+          />
+          <input 
+            id="submit" 
+            type="submit" 
+            value="Get Started" 
+          />
+        </form>
+      </section>
+
+      <!-- Features Section -->
+      <section id="features">
+        <h2>Features</h2>
+        <ul class="features-list">
+          <li>
+            <h3>Expense Tracking</h3>
+            <p>Automatically categorize and monitor your daily expenses.</p>
+          </li>
+          <li>
+            <h3>Smart Budgeting</h3>
+            <p>Create and manage budgets based on your habits.</p>
+          </li>
+          <li>
+            <h3>Reports & Analytics</h3>
+            <p>Gain insights into your spending and saving trends.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- About Section -->
+      <section id="about">
+        <h2>About</h2>
+        <p>Our mission is to simplify personal finance management for everyone. Whether you're a student, a freelancer, or a professional, our app provides the tools to make informed money decisions.</p>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing">
+        <h2>Pricing</h2>
+        <ul class="pricing-plans">
+          <li>
+            <h3>Free Plan</h3>
+            <p>Basic features to help you get started — always free.</p>
+          </li>
+          <li>
+            <h3>Premium Plan</h3>
+            <p>Advanced analytics and automation for power users.</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Promo Video Section -->
+      <section id="promo">
+        <h2>See It In Action</h2>
+        <!-- Added accessible title and aria-label -->
+        <iframe 
+          id="video"
+          width="560" 
+          height="315" 
+          src="https://www.youtube.com/embed/HwHGFp5jR7o" 
+          title="Personal Finance App Demo Video"
+          aria-label="App demo video showing finance tracking features"
+          frameborder="0" 
+          allowfullscreen>
+        </iframe>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+      <h2>Contact</h2>
+      <p>Have questions or feedback? We'd love to hear from you!</p>
+      <p>Email: <a href="mailto:support@financeapp.com">support@financeapp.com</a></p>
+    </footer>
+  </body>
+</html>
